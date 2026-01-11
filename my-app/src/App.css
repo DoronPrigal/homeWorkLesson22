@@ -1,0 +1,16 @@
+#posts {
+    display: grid;
+    gap:10px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.post {
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:3px 3px 20px rgba(0,0,0,0.2);
+}
+
+.post .title{
+    font-weight:bold;
+}
